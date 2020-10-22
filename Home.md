@@ -1,1 +1,1 @@
-Welcome to the Data-Visualization-Technique!
+Welcome to the Data Visualization Technique!
